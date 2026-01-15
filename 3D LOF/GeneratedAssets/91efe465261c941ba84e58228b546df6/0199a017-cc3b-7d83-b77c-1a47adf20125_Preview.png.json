@@ -1,0 +1,11 @@
+{
+    "asset": "91efe465261c941ba84e58228b546df6",
+    "fileName": "0199a017-cc3b-7d83-b77c-1a47adf20125_Preview.png",
+    "prompt": "Paper",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 850786855,
+    "w3CTraceId": "34825458c3d0c24aa97d71b98797e942",
+    "refinementMode": "Generation"
+}

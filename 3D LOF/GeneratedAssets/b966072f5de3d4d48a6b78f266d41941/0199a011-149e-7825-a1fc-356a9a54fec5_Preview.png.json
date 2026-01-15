@@ -1,0 +1,11 @@
+{
+    "asset": "b966072f5de3d4d48a6b78f266d41941",
+    "fileName": "0199a011-149e-7825-a1fc-356a9a54fec5_Preview.png",
+    "prompt": "dark leather texture",
+    "negativePrompt": "fur",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 388141228,
+    "w3CTraceId": "4315c1c67af8994341c5f54f0c8df869",
+    "refinementMode": "Generation"
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "518ff0ea448e34e7eb04ab85e9e5d3d1",
+    "fileName": "0199a01c-ce69-7e24-b840-a8cead699555_Preview.png",
+    "prompt": "leather",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1413626189,
+    "w3CTraceId": "b1e73aa2bebd328b30441b1f60d88f01",
+    "refinementMode": "Generation"
+}

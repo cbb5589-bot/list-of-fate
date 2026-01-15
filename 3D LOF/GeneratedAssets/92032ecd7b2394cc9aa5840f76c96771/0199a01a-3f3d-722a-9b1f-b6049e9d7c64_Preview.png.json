@@ -1,0 +1,11 @@
+{
+    "asset": "92032ecd7b2394cc9aa5840f76c96771",
+    "fileName": "0199a01a-3f3d-722a-9b1f-b6049e9d7c64_Preview.png",
+    "prompt": "Amethyst",
+    "negativePrompt": "shin, cracks",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1766217828,
+    "w3CTraceId": "47302f4a5c264030030ecee21bf18235",
+    "refinementMode": "Generation"
+}

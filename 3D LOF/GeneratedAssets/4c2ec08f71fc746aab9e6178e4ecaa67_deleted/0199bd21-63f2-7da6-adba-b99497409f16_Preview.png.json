@@ -1,0 +1,11 @@
+{
+    "asset": "4c2ec08f71fc746aab9e6178e4ecaa67",
+    "fileName": "0199bd21-63f2-7da6-adba-b99497409f16_Preview.png",
+    "prompt": "Feather texture, soft, feather quill texture,",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1949195125,
+    "w3CTraceId": "52a0e1cca6855c103e27e8e1675f30b3",
+    "refinementMode": "Generation"
+}

@@ -1,0 +1,11 @@
+{
+    "asset": "4c2ec08f71fc746aab9e6178e4ecaa67",
+    "fileName": "0199bd1f-2786-736e-913e-5062af4637db_Preview.png",
+    "prompt": "Feather texture",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1187733755,
+    "w3CTraceId": "80536dd590ab585e99f1f50943bb858d",
+    "refinementMode": "Generation"
+}
